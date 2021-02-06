@@ -15,6 +15,8 @@ Wanneer je werkt aan een Open Source project, betekent het dat iedereen vrij is 
 4. Wannneer ik me wil laten registreren bij een app, wil ik dat ik via mijn google account kan, zodat ik niet al mijn gegevens hoef in te voeren.
 5. Wanneer ik een matching app gebruik, wil ik personen op een simpele manier een like of dislike kunnen geven, zodat ik in korte tijd veel matches kan krijgen.
 
+Gekozen Job Story: 2.
+
 ## Requirements list
 * De gebruiker wil verschillende gebruikers van de app een like of dislike kunnen geven.
 * De gebruiker wil genoeg informatie verkrijgen van andere gebruikers, zodat er een goed besluit kan worden genomen of er een like of dislike kan worden gegeven.
