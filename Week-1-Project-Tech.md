@@ -1,4 +1,5 @@
 ## Documentatie onderzoek
+### Over git
 
 ## Job stories
 1. Wanneer ik een matching app gebruik, wil ik een notificatie krijgen als ik een match met iemand heb, zodat ik vervolgens kan zien wie diegene is.
