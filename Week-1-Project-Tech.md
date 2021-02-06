@@ -15,5 +15,5 @@
 * De oplossing moet zorgen voor voldoende matches van kwalitiet voor de gebruiker.
 
 ## Wireframe
-![IMG_20210206_102301](https://user-images.githubusercontent.com/74137185/107115011-0125ab00-686a-11eb-8aa6-3abe3ebbc3b7.jpg)
 ![IMG_20210206_105054](https://user-images.githubusercontent.com/74137185/107115017-0551c880-686a-11eb-905e-433da41361b5.jpg)
+![IMG_20210206_102301](https://user-images.githubusercontent.com/74137185/107115011-0125ab00-686a-11eb-8aa6-3abe3ebbc3b7.jpg)
