@@ -1,5 +1,6 @@
 ## Documentatie onderzoek
 ### Over git
+Een Version Control System is goed om elke versie van bestanden te bewaren. Als je iets fouts doet met een nieuwere versie, kan je altijd een oudere versie terughalen.
 
 ## Job stories
 1. Wanneer ik een matching app gebruik, wil ik een notificatie krijgen als ik een match met iemand heb, zodat ik vervolgens kan zien wie diegene is.
