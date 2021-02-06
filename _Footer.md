@@ -1,1 +1,1 @@
-Wiki for Blok Tech | Aron Pelgrim| Tech 2 |
+Wiki for Blok Tech | Aron Pelgrim | Tech 2 |
