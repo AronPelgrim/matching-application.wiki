@@ -1,6 +1,8 @@
 ## Documentatie onderzoek
-### Over git
-Een Version Control System is goed om elke versie van bestanden te bewaren. Als je iets fouts doet met een nieuwere versie, kan je altijd een oudere versie terughalen.
+### Version control systems
+Een Version Control System is goed om elke versie van bestanden te bewaren. Als je iets fouts doet met een nieuwere versie, kan je altijd een oudere versie terughalen. Centralized Version Control Systems zijn er om alle versies van bestanden in één centrale plek te bewaren, zodat er kan worden samengewerkt, doordat meerdere personen toegang hebben tot deze bestanden. Distributed Version Control Systems nemen de hele repository over, samen met alle versies daarvan. Als er iets gebeurd met de server, kan de gebruiker de gehele repository terug zetten op de server.
+
+### Over Git
 
 ## Job stories
 1. Wanneer ik een matching app gebruik, wil ik een notificatie krijgen als ik een match met iemand heb, zodat ik vervolgens kan zien wie diegene is.
