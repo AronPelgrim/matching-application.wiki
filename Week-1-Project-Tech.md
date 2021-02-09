@@ -10,7 +10,7 @@ Wanneer je werkt aan een Open Source project, betekent het dat iedereen vrij is 
 
 ## Job stories
 1. Wanneer ik een matching app gebruik, wil ik een notificatie krijgen als ik een match met iemand heb, zodat ik vervolgens kan zien wie diegene is.
-2. Wanneer ik iemand online wil leren kennen, wil ik dat dit gebeurt op basis van verschillende interesses, zodat er een grote kans is op een goede connectie.
+2. Wanneer ik iemand online wil leren kennen, wil ik dat dit gebeurt op basis van muzieksmaak en dat er bij een match pas verdere informatie met een foto wordt laten zien, zodat er een grote kans is op een goede connectie.
 3. Wannneer ik met iemand ben gematched, wil ik een bericht kunnen sturen, zodat ik kan kijken of er een goede connectie is met de persoon waarmee ik ben gematched.
 4. Wannneer ik me wil laten registreren bij een app, wil ik dat ik via mijn google account kan, zodat ik niet al mijn gegevens hoef in te voeren.
 5. Wanneer ik een matching app gebruik, wil ik personen op een simpele manier een like of dislike kunnen geven, zodat ik in korte tijd veel matches kan krijgen.
@@ -18,11 +18,8 @@ Wanneer je werkt aan een Open Source project, betekent het dat iedereen vrij is 
 Gekozen Job Story: 2.
 
 ## Requirements list
-* De gebruiker wil verschillende gebruikers van de app een like of dislike kunnen geven.
-* De gebruiker wil genoeg informatie verkrijgen van andere gebruikers, zodat er een goed besluit kan worden genomen of er een like of dislike kan worden gegeven.
-* De gebruiker wil matchen met andere personen op basis van muzieksmaak.
-* De gebruiker wil op een snelle manier likes of dislikes geven.
-* De oplossing moet zorgen voor voldoende matches van kwalitiet voor de gebruiker.
+* Een profiel met verschillende info van muzieksmaak.
+* Aanvulling op profiel met informatie over een persoon, die pas bij een match kan worden gezien.
 
 ## Wireframe
 ![IMG_20210206_105054](https://user-images.githubusercontent.com/74137185/107115017-0551c880-686a-11eb-905e-433da41361b5.jpg)
