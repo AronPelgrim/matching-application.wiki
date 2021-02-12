@@ -27,3 +27,7 @@ Gekozen Job Story: 2.
 ## Wireframe
 ![IMG_20210206_105054](https://user-images.githubusercontent.com/74137185/107115017-0551c880-686a-11eb-905e-433da41361b5.jpg)
 ![IMG_20210206_102301](https://user-images.githubusercontent.com/74137185/107115011-0125ab00-686a-11eb-8aa6-3abe3ebbc3b7.jpg)
+
+# Week 2
+## Git strategy
+Een nieuwe handige command die ik ga gebruiken is git diff die stelt je in staat om veranderingen in de working directory te vergelijken met een eerder gecommitteerde versie. Dit kan alleen niet als er al wijzigingen zijn gestaged. Als dit het geval is kan ik git diff --staged gebruiken.
