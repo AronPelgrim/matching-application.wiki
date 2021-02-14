@@ -16,3 +16,4 @@ Handlebars is een van de meest geavanceerde feature-rijke en populaire van alle 
 Bovell, B. R. (2013, 18 februari). Handlebars.js Tutorial: Learn Everything About Handlebars.js JavaScript Templating. Geraadpleegd op 14 februari 2021, van https://javascriptissexy.com/handlebars-js-tutorial-learn-everything-about-handlebars-js-javascript-templating/#:%7E:text=The%20most%20important%20use%20of,a%20worthy%20alternative%20to%20Handlebars.
 
 ### Conclusie
+Ik heb besloten om te gaan werken met EJS. Ik heb al een beetje ervaring met JavaScript, dus hoop ik dat het goed te doen is om hiermee te werken. Verder denk ik dat het goed is om een goede manier te hebben om bugs op te lossen, om dat die er waarschijnlijk wel gaan komen.
