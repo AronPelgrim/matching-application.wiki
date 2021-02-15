@@ -20,9 +20,9 @@ Gekozen Job Story: 4.
 
 ## Requirements list
 * Een profiel met verschillende info van muzieksmaak.
-* Aanvulling op profiel met informatie over een persoon, die pas bij een match kan worden gezien.
-* Een feature om te liken of te disliken.
-* Een lijst met matches die naar keuze gesorteerd kunnen worden.
+* Plaatsing naar een genre.
+* Personen zien met dezelfde genre.
+* profiel bewerken met nieuwe info muzieksmaak.
 
 ## Wireframe
 ![IMG_20210206_105054](https://user-images.githubusercontent.com/74137185/107115017-0551c880-686a-11eb-905e-433da41361b5.jpg)
