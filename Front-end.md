@@ -9,3 +9,5 @@ Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Geraadpleeg
 
 Gilfillan, J. (2014, 24 februari). What is Progressive Enhancement? | Actually. Geraadpleegd op 10 februari 2021, van https://www.actuallywecreate.com/what-is-progressive-enhancement/
 
+# Week 2
+
