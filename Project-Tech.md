@@ -46,4 +46,4 @@ Om in VS Code een kleurthema te krijgen moet je het volgende doen; ``` File > Pr
 ## User and Workspace 
 User Settings: Instellingen die wereldwijd van toepassing zijn op elk exemplaar van VS Code dat u opent.
 Workspace Settings: Instellingen die zijn opgeslagen in jou Workspace en alleen van toepassing zijn wanneer de werkruimte is geopend.
-Om deze settings te maken moet je het volgende doen; File > ``` Preferences > Settings ```
+Om deze settings te maken moet je het volgende doen; ``` File > Preferences > Settings ```. Elke instelling kan worden bewerkt door een checkbox, een input of een drop-down list. Bewerk de tekst of selecteer de optie die je wilt wijzigen in de gewenste instellingen.
