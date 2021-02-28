@@ -42,3 +42,8 @@ Indien toegepast, zal deze commit" denkbeeldig voor de commit message te zetten.
 # Week 3
 ## Kleurthema
 Om in VS Code een kleurthema te krijgen moet je het volgende doen; ``` File > Preferences > Color Theme ```. Vervolgens krijg je een lijst te zien met verschillende kleurthema's. Ook kan je een thema van de marketplace krijgen. Je installeert deze en start je VS Code opnieuw op, waarna het nieuwe thema beschikbaar zal zijn. Je kunt naar thema's zoeken in het zoekvak Extensies ``` (Ctrl + Shift + X) ``` met behulp van het filter ``` @category: "themes". ``` U kunt uw actieve kleurenthema aanpassen met de ``` workbench.colorCustomizations ``` en ``` editor.tokenColorCustomizations ```. Gebruik ``` editor.tokenColorCustomizations ``` in uw gebruikersinstellingen settings.json-bestand om de syntax highlighting colors van de editor af te stemmen.
+
+## User and Workspace 
+User Settings: Instellingen die wereldwijd van toepassing zijn op elk exemplaar van VS Code dat u opent.
+Workspace Settings: Instellingen die zijn opgeslagen in jou Workspace en alleen van toepassing zijn wanneer de werkruimte is geopend.
+Om deze settings te maken moet je het volgende doen; File > ``` Preferences > Settings ```
