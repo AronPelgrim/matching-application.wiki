@@ -38,3 +38,7 @@ Een nieuwe handige command die ik ga gebruiken is git diff die stelt je in staat
 ### Commit messages
 Een goede commit message is noodzakelijk om te laten zien waarom er een verandering is gemaakt. Ik bij een ingewikkelde verandering zal ik een commit een korte duidelijke titel geven, met een body waarin er een uitgebreide beschrijving wordt gegeven. Als ik het in één regel duidelijk kan maken in ongeveer 50 karakters, zal ik de body ook weg laten. Een goede regel die ik zal gebruiken is om de zin "
 Indien toegepast, zal deze commit" denkbeeldig voor de commit message te zetten. 
+
+# Week 3
+## Kleurthema
+Om in VS Code een kleurthema te krijgen moet je het volgende doen; ``` File > Preferences > Color Theme ```. Vervolgens krijg je een lijst te zien met verschillende kleurthema's. Ook kan je een thema van de marketplace krijgen. Je installeert deze en start je VS Code opnieuw op, waarna het nieuwe thema beschikbaar zal zijn. Je kunt naar thema's zoeken in het zoekvak Extensies ``` (Ctrl + Shift + X) ``` met behulp van het filter ``` @category: "thema's". ```
