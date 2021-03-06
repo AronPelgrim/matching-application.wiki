@@ -14,8 +14,4 @@
 
 ## Frontend
 * [Progressive Enhancement ](https://github.com/AronPelgrim/matching-application/wiki/Progressive-Enhancement)
-* [Hans](#usage)
-* [Hans](#support)
-* [Hans](#roadmap)
-* [Hans](#credits)
-* [Hans](#license)
+* [Hans]()
