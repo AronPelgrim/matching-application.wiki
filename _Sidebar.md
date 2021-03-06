@@ -13,7 +13,7 @@
 * [Templating engines](https://github.com/AronPelgrim/matching-application/wiki/Templating-engines)
 
 ## Frontend
-* [Hans](#features)
+* [Progressive Enhancement ](https://github.com/AronPelgrim/matching-application/wiki/Progressive-Enhancement)
 * [Hans](#usage)
 * [Hans](#support)
 * [Hans](#roadmap)
