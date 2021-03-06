@@ -6,7 +6,7 @@
 * [Design & Styling](#credits)
 
 ## Backend
-* [Templating engines](https://github.com/AronPelgrim/matching-application/wiki/Back-end)
+* [Templating engines](https://github.com/AronPelgrim/matching-application/wiki/Templating-engines)
 
 ## Frontend
 * [Hans](#features)
