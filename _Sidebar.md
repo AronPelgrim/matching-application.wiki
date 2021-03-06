@@ -1,10 +1,9 @@
 ## Project Tech
-* [Hans](#features)
-* [Hans](#usage)
-* [Hans](#support)
-* [Hans](#roadmap)
-* [Hans](#credits)
-* [Hans](#license)
+* [Ideas & Concept](#features)
+* [Job Stories](#usage)
+* [Requirements](#support)
+* [Interface](#roadmap)
+* [Design & Styling](#credits)
 
 ## Backend
 * [Templating engines](https://github.com/AronPelgrim/matching-application/wiki/Back-end)
