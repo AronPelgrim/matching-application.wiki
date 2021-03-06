@@ -5,6 +5,7 @@
 * [Requirements](https://github.com/AronPelgrim/matching-application/wiki/Requirements)
 * [Interface](https://github.com/AronPelgrim/matching-application/wiki/Interface)
 * [Git strategy](https://github.com/AronPelgrim/matching-application/wiki/Git-strategy)
+* [text editor](https://github.com/AronPelgrim/matching-application/wiki/text-editor)
 
 ## Backend
 * [Templating engines](https://github.com/AronPelgrim/matching-application/wiki/Templating-engines)
