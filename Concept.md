@@ -1,2 +1,2 @@
-##Concept 
+## Concept 
 De feature die ik ga uitwerken voor de matching application heet Music Matching. De gebruiker kan een lijstje met favoriete nummers bij het profiel toevoegen. Op basis van dit lijstje wordt de gebruiker aan een muziekgenre gekoppeld. Op deze manier kan de gebruiker matchen met personen die dezelfde muzieksmaak hebben. Het kan natuurlijk ook zo zijn de muzieksmaak van de gebruiker na verloop van tijd verandert. Het lijstje met favoriete nummers kan daarom aangepast worden door de gebruiker.
