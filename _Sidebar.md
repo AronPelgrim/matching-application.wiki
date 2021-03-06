@@ -1,11 +1,13 @@
 ## Project Tech
 * [Version control](https://github.com/AronPelgrim/matching-application/wiki/Version-control)
-* [Concept](#features)
+* [Concept]()
 * [Job Stories](https://github.com/AronPelgrim/matching-application/wiki/Job-stories)
 * [Requirements](https://github.com/AronPelgrim/matching-application/wiki/Requirements)
 * [Interface](https://github.com/AronPelgrim/matching-application/wiki/Interface)
 * [Git strategy](https://github.com/AronPelgrim/matching-application/wiki/Git-strategy)
 * [Text editor](https://github.com/AronPelgrim/matching-application/wiki/text-editor)
+* [Linters]()
+* [CLI]()
 
 ## Backend
 * [Templating engines](https://github.com/AronPelgrim/matching-application/wiki/Templating-engines)
