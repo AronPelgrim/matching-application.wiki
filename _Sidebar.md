@@ -11,6 +11,7 @@
 
 ## Backend
 * [Templating engines](https://github.com/AronPelgrim/matching-application/wiki/Templating-engines)
+* [Database structure]()
 
 ## Frontend
 * [Progressive Enhancement ](https://github.com/AronPelgrim/matching-application/wiki/Progressive-Enhancement)
