@@ -1,7 +1,7 @@
 ## Project Tech
 * [Ideas & Concept](#features)
 * [Job Stories](https://github.com/AronPelgrim/matching-application/wiki/Job-stories)
-* [Requirements](#support)
+* [Requirements](https://github.com/AronPelgrim/matching-application/wiki/Requirements)
 * [Interface](#roadmap)
 * [Design & Styling](#credits)
 
