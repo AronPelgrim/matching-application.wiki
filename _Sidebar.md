@@ -2,7 +2,7 @@
 * [Ideas & Concept](#features)
 * [Job Stories](https://github.com/AronPelgrim/matching-application/wiki/Job-stories)
 * [Requirements](https://github.com/AronPelgrim/matching-application/wiki/Requirements)
-* [Interface](#roadmap)
+* [Interface](https://github.com/AronPelgrim/matching-application/wiki/Interface)
 * [Design & Styling](#credits)
 
 ## Backend
