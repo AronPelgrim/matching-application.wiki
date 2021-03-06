@@ -17,3 +17,5 @@
 * [Codeplan](https://github.com/AronPelgrim/matching-application/wiki/Codeplan)
 * [Scope]()
 * [Context]()
+* [Hoisting]()
+* [Closures]()
