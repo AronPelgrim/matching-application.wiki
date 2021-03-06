@@ -15,3 +15,5 @@
 ## Frontend
 * [Progressive Enhancement ](https://github.com/AronPelgrim/matching-application/wiki/Progressive-Enhancement)
 * [Codeplan](https://github.com/AronPelgrim/matching-application/wiki/Codeplan)
+* [Scope]()
+* [Context]()
