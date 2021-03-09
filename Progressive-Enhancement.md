@@ -15,3 +15,7 @@ Projecten die Progressive Enhancement gebruiken zijn gemakkelijk te onderhouden.
 Gilfillan, J. (2014, 24 februari). What is Progressive Enhancement? | Actually. Geraadpleegd op 10 februari 2021, van https://www.actuallywecreate.com/what-is-progressive-enhancement/
 
 Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Geraadpleegd op 10 februari 2021, van https://en.wikipedia.org/wiki/Progressive_enhancement
+
+Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Geraadpleegd op 9 maart 2021, van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+(2017). [Illustratie Progressive Enhancement]. What is Progressive Enhancement and Why Should You Care? Geraadpleegd van https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
