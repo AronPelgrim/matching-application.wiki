@@ -11,3 +11,6 @@ function transform() {
   console.log(species);
 }
 ```
+
+
+De nieuwe trefwoorden let en const hebben echter een blokscope. Dit betekent dat er een nieuw, lokale scope wordt gemaakt van elk type blok, inclusief functies, if-statements en for en while-loops.
