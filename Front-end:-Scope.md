@@ -3,11 +3,11 @@ Scope in JavaScript verwijst naar de huidige context van code, die de toegankeli
 
 ```javascript
 // Initialiseer een globale variable
-var species = "human";
+var soort= "mens";
 
 function transform() {
   // Initialiseer een locale, function-scoped variable
-  var species = "werewolf";
+  var soort= "weerwolf";
   console.log(species);
 }
 ```
@@ -15,7 +15,7 @@ function transform() {
 De nieuwe trefwoorden **let en const** hebben een blokscope. Dit betekent dat er een nieuwe, lokale scope wordt gemaakt van elk type blok, inclusief functies, if-statements en for en while-loops.
 
 ```javascript
-var fullMoon = true;
+var volleMaan = true;
 
 // Initialiseer een globale variable
 let species = "human";
