@@ -1,3 +1,16 @@
 ## Closures
 Een closure is een functie in JavaScript waarbij een innerlijke functie toegang heeft tot de variabelen van de buitenste, insluitende functie (een scope chain). Een closure heeft drie scope chains; Het heeft toegang tot de variabelen van zijn eigen scope, gedefinieerd tussen de accolades. 
 Het heeft toegang tot de variabelen van de buitenste functie. Ook heeft het toegang tot de globale variabelen. 
+
+Hieronder is een voorbeeld van closure te zien waarbij 
+```javascript
+function outer() {
+   var b = 10;
+   function inner() {
+        
+         var a = 20; 
+         console.log(a+b);
+    }
+   return inner;
+}
+```
