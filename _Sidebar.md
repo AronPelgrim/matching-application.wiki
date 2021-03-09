@@ -8,6 +8,7 @@
 * [Text editor](https://github.com/AronPelgrim/matching-application/wiki/text-editor)
 * [Linters]()
 * [CLI]()
+* [Deployment]()
 
 ## Backend
 * [Templating engines](https://github.com/AronPelgrim/matching-application/wiki/Templating-engines)
