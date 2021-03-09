@@ -16,6 +16,16 @@ De omgeving (of scope) waarin een regel wordt uitgevoerd, staat bekend als de ex
 
 Als standaard is de execution context van een execution, globaal. Wat betekent dat als een code wordt uitgevoerd als onderdeel van een eenvoudige functieaanroep, dit verwijst naar een globaal object.
 
+```javascript
+function foo () {
+	console.log("Simple function call");
+	console.log(this === window); 
+}
+
+foo();	//prints true on console
+console.log(this === window) //Prints true on console.
+```
+
 ### Bronnen
 JavaScript this. (z.d.). Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_this.asp
 
