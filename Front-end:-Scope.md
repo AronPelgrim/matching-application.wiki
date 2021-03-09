@@ -13,4 +13,4 @@ function transform() {
 ```
 
 
-De nieuwe trefwoorden **let en const** hebben een blokscope. Dit betekent dat er een nieuw, lokale scope wordt gemaakt van elk type blok, inclusief functies, if-statements en for en while-loops.
+De nieuwe trefwoorden **let en const** hebben een blokscope. Dit betekent dat er een nieuwe, lokale scope wordt gemaakt van elk type blok, inclusief functies, if-statements en for en while-loops.
