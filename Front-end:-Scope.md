@@ -18,19 +18,19 @@ De nieuwe trefwoorden **let en const** hebben een blokscope. Dit betekent dat er
 var volleMaan = true;
 
 // Initialiseer een globale variable
-let species = "human";
+let soort = "mens";
 
-if (fullMoon) {
+if (volleMaan ) {
   // Initialiseer een, blok-scoped variable
-  let species = "werewolf";
-  console.log(`It is a full moon. Lupin is currently a ${species}.`);
+  let soort = "weerwolf";
+  console.log(`Het is volle maan, de soort: ${soort}.`);
 }
 
-console.log(`It is not a full moon. Lupin is currently a ${species}.`);
+console.log(`Het is volle maan, de soort: ${soort}.`);
 ```
 ```
-It is a full moon. Lupin is currently a werewolf.
-It is not a full moon. Lupin is currently a human.
+Het is volle maan, de soort: weerwolf.
+Het is volle maan, de soort: mens.
 ```
 
 Een interessante eigenschap van scopes is dat ze kunnen worden genest. In het volgende voorbeeld maakt de function run () een bereik aan, en binnen een if voorwaarde codeblok maakt een ander bereik aan.
