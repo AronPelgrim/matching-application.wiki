@@ -22,8 +22,8 @@ function foo () {
 	console.log(this === window); 
 }
 
-foo();	//prints true on console
-console.log(this === window) //Prints true on console.
+foo();	//Geeft 'true' weer op console
+console.log(this === window) //Geeft 'true' weer op console
 ```
 
 ### Bronnen
