@@ -33,26 +33,26 @@ Het is volle maan, de soort: weerwolf.
 Het is volle maan, de soort: mens.
 ```
 
-Een interessante eigenschap van scopes is dat ze kunnen worden genest. In het volgende voorbeeld maakt de function run () een bereik aan, en binnen een if voorwaarde codeblok maakt een ander bereik aan.
+Een interessante eigenschap van scopes is dat ze kunnen worden genest. In het volgende voorbeeld maakt de function groet () een bereik aan, en binnen een if voorwaarde codeblok maakt een ander bereik aan.
 
 ```javascript
-function run() {
-  // "run" function-scope
-  const message = 'Run, Forrest, Run!';
+function groet() {
+  // "groet" function-scope
+  const bericht = 'Hallo!';
 
   if (true) {
     // "if" code blok-scope
-    const friend = 'Bubba';
-    console.log(message);
+    const berichtAntwoord = 'Doei!';
+    console.log(bericht);
   }
 
-  console.log(friend); 
+  console.log(berichtAntwoord); 
 }
 
-run();
+groet();
 ```
 ```
-Run, Forrest, Run!
+Hallo!
 ReferenceError
 ```
 
