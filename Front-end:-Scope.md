@@ -37,7 +37,7 @@ Een interessante eigenschap van scopes is dat ze kunnen worden genest. In het vo
 
 ```javascript
 function run() {
-  // "run" function scope
+  // "run" function-scope
   const message = 'Run, Forrest, Run!';
 
   if (true) {
