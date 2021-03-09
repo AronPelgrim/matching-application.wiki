@@ -3,8 +3,8 @@ Context is altijd de waarde van het trefwoord **'this'**. Dit is een verwijzing 
 
 ```javascript
 var person = {
-  firstName: "John",
-  lastName : "Doe",
+  firstName: "Aron",
+  lastName : "Pelgrim",
   id     : 5566,
   fullName : function() {
     return this.firstName + " " + this.lastName;
