@@ -14,3 +14,6 @@ function outer() {
    return inner;
 }
 ```
+
+### Bronnen
+Ram, P. (2019, 29 augustus). A simple guide to help you understand closures in JavaScript. Geraadpleegd op 9 maart 2021, van https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
