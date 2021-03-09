@@ -5,7 +5,7 @@ Progressive Enhancement stelt ontwikkelaars en ontwerpers in staat zich te conce
 
 Je kan Progressive Enhancement opsplitsen in verschillende lagen, waarbij elke laag voortbouwt op de vorige om de interactie met de website te verbeteren. De eerste laag is schone, semantische HTML. De tweede laag is CSS. Hierdoor kan de visuele weergave van de inhoud van een website worden gewijzigd. De derde laag is JavaScript. Hierdoor kan je de gebruikers verbeterde bruikbaarheid bieden. 
 
-De Verschillende lagen zou je kunnen zien in de onderstaande afbeelding, de eerste taart stelt de HTML voor, de tweede taart de CSS en de derde taart de JavaScript.
+```De Verschillende lagen zou je kunnen zien in de onderstaande afbeelding, de eerste taart stelt de HTML voor, de tweede taart de CSS en de derde taart de JavaScript.```
 ![Knipsel](https://user-images.githubusercontent.com/74137185/110510990-0b0a2a80-8104-11eb-9ca8-11b73dbc7e6b.JPG)
 
 ### Bronnen
