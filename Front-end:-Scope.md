@@ -43,11 +43,15 @@ function run() {
   if (true) {
     // "if" code block scope
     const friend = 'Bubba';
-    console.log(message); // 'Run, Forrest, Run!'
+    console.log(message);
   }
 
-  console.log(friend); // throws ReferenceError
+  console.log(friend); 
 }
 
 run();
+```
+```
+Run, Forrest, Run!
+ReferenceError
 ```
