@@ -19,4 +19,4 @@
 * [Scope](https://github.com/AronPelgrim/matching-application/wiki/Front-end:-Scope)
 * [Context](https://github.com/AronPelgrim/matching-application/wiki/Front-end:-Context)
 * [Hoisting](https://github.com/AronPelgrim/matching-application/wiki/Front-end:-Hoisting)
-* [Closures]()
+* [Closures](https://github.com/AronPelgrim/matching-application/wiki/Front-end:-Closures)
