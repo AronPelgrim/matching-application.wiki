@@ -30,3 +30,5 @@ console.log(this === window) //Geeft 'true' weer op console
 JavaScript this. (z.d.). Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_this.asp
 
 Gupta, D. (2019, 26 december). Understanding Javascript ‘this’ keyword (Context) - Towards Data Science. Geraadpleegd op 9 maart 2021, van https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
+
+P. (2020, 4 mei). Understanding the “this” Keyword in JavaScript - Better Programming. Geraadpleegd op 9 maart 2021, van https://betterprogramming.pub/understanding-the-this-keyword-in-javascript-cb76d4c7c5e8
