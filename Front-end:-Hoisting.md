@@ -13,3 +13,22 @@ var name;
 console.log(name); // Geeft undefined 
 name = 'Mukul Latiyan';  
 ```
+
+Bij functions gebeurt in principe hetzelfde. 
+```javascript
+function fun(){ 
+    console.log(name); 
+    var name = 'Mukul Latiyan';  
+} 
+fun(); // Geeft undefined 
+```
+
+De bovenstaande functie wordt gelezen als:
+```javascript
+function fun(){ 
+    var name; 
+    console.log(name); 
+    name = 'Mukul Latiyan'; 
+} 
+fun(); // Geeft  undefined 
+```
