@@ -4,21 +4,21 @@ In JavaScript is Hoisting het standaardgedrag waarbij alle declaraties bovenaan 
 De onderstaande code geeft een undefined.
 ```javascript
 console.log(name); // Geeft undefined 
-var name = 'Mukul Latiyan';  
+var name = 'Aron Pelgrim';  
 ```
 
 Dat komt doordat de Javascript engine alleen de declaratie hoist, hieronder wordt duidelijk wat de JavaScript engine leest.
 ```javascript
 var name; 
 console.log(name); // Geeft undefined 
-name = 'Mukul Latiyan';  
+name = 'Aron Pelgrim';  
 ```
 
 Bij functions gebeurt in principe hetzelfde. 
 ```javascript
 function fun(){ 
     console.log(name); 
-    var name = 'Mukul Latiyan';  
+    var name = 'Aron Pelgrim';  
 } 
 fun(); // Geeft undefined 
 ```
@@ -28,7 +28,7 @@ De bovenstaande functie wordt gelezen als:
 function fun(){ 
     var name; 
     console.log(name); 
-    name = 'Mukul Latiyan'; 
+    name = 'Aron Pelgrim'; 
 } 
 fun(); // Geeft  undefined 
 ```
@@ -36,8 +36,8 @@ fun(); // Geeft  undefined
 Om deze fout te vermijden, kan je ervoor zorgen dat je de variabele tegelijkertijd declareert en toewijst, voordat je deze gebruikt. Zoals in de onderstaande code wordt gedaan.
 ```javascript
 function fun(){ 
-    var name = 'Mukul Latiyan'; 
-    console.log(name); // Mukul Latiyan 
+    var name = 'Aron Pelgrim'; 
+    console.log(name); // Aron Pelgrim
 } 
 fun(); 
 ```
