@@ -18,5 +18,5 @@
 * [Codeplan](https://github.com/AronPelgrim/matching-application/wiki/Codeplan)
 * [Scope](https://github.com/AronPelgrim/matching-application/wiki/Front-end:-Scope)
 * [Context](https://github.com/AronPelgrim/matching-application/wiki/Front-end:-Context)
-* [Hoisting]()
+* [Hoisting](https://github.com/AronPelgrim/matching-application/wiki/Front-end:-Hoisting)
 * [Closures]()
