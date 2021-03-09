@@ -55,3 +55,8 @@ run();
 Run, Forrest, Run!
 ReferenceError
 ```
+
+### Bronnen
+Rascia, T. (2021, 3 maart). Understanding Variables, Scope, and Hoisting in JavaScript. Geraadpleegd op 9 maart 2021, van https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript#difference-between-var,-let,-and-const
+
+Pavlutin, D. (2020, 24 april). A Simple Explanation of Scope in JavaScript. Geraadpleegd op 9 maart 2021, van https://dmitripavlutin.com/javascript-scope/
