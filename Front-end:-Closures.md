@@ -19,3 +19,5 @@ In JavaScript zijn closures het voornaamste concept dat wordt gebruikt om gegeve
 
 ### Bronnen
 Ram, P. (2019, 29 augustus). A simple guide to help you understand closures in JavaScript. Geraadpleegd op 9 maart 2021, van https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
+
+Elliott, E. (2020, 26 augustus). Master the JavaScript Interview: What is a Closure? Geraadpleegd op 9 maart 2021, van https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-closure-b2f0d2152b36
