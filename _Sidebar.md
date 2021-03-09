@@ -17,6 +17,6 @@
 * [Progressive Enhancement ](https://github.com/AronPelgrim/matching-application/wiki/Progressive-Enhancement)
 * [Codeplan](https://github.com/AronPelgrim/matching-application/wiki/Codeplan)
 * [Scope](https://github.com/AronPelgrim/matching-application/wiki/Front-end:-Scope)
-* [Context]()
+* [Context](https://github.com/AronPelgrim/matching-application/wiki/Front-end:-Context)
 * [Hoisting]()
 * [Closures]()
