@@ -9,6 +9,8 @@ De Verschillende lagen zou je kunnen zien in de onderstaande afbeelding, de eers
 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/110510990-0b0a2a80-8104-11eb-9ca8-11b73dbc7e6b.JPG)
 
+Projecten die Progressive Enhancement gebruiken zijn gemakkelijk te onderhouden. Met de focus op een sterke basis, kunnen ontwikkelaars zich concentreren op meer complexe delen van de systeeminteractie zonder zich zorgen te hoeven maken over de basis. 
+
 ### Bronnen
 Gilfillan, J. (2014, 24 februari). What is Progressive Enhancement? | Actually. Geraadpleegd op 10 februari 2021, van https://www.actuallywecreate.com/what-is-progressive-enhancement/
 
