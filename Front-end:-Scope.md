@@ -33,7 +33,7 @@ It is a full moon. Lupin is currently a werewolf.
 It is not a full moon. Lupin is currently a human.
 ```
 
-Een interessante eigenschap van scopes is dat ze kunnen worden genest. In het volgende voorbeeld maakt de functie run () een bereik aan, en binnen een if voorwaarde codeblok maakt een ander bereik aan.
+Een interessante eigenschap van scopes is dat ze kunnen worden genest. In het volgende voorbeeld maakt de function run () een bereik aan, en binnen een if voorwaarde codeblok maakt een ander bereik aan.
 
 ```javascript
 function run() {
