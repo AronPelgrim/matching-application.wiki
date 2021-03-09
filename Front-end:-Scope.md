@@ -41,7 +41,7 @@ function run() {
   const message = 'Run, Forrest, Run!';
 
   if (true) {
-    // "if" code block scope
+    // "if" code blok-scope
     const friend = 'Bubba';
     console.log(message);
   }
