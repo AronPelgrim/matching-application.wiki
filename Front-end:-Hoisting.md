@@ -32,3 +32,12 @@ function fun(){
 } 
 fun(); // Geeft  undefined 
 ```
+
+Om deze fout te vermijden, kan je ervoor zorgen dat je de variabele tegelijkertijd declareert en toewijst, voordat je deze gebruikt. Zoals in de onderstaande code wordt gedaan.
+```javascript
+function fun(){ 
+    var name = 'Mukul Latiyan'; 
+    console.log(name); // Mukul Latiyan 
+} 
+fun(); 
+```
