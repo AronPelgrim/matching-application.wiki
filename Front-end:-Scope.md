@@ -3,12 +3,12 @@ Scope in JavaScript verwijst naar de huidige context van code, die de toegankeli
 
 ```javascript
 // Initialiseer een globale variable
-var soort= "mens";
+var soort = "mens";
 
-function transform() {
+function transformeer() {
   // Initialiseer een locale, function-scoped variable
-  var soort= "weerwolf";
-  console.log(species);
+  var soort = "weerwolf";
+  console.log(soort);
 }
 ```
 
