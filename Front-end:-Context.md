@@ -15,3 +15,8 @@ var person = {
 De omgeving (of scope) waarin een regel wordt uitgevoerd, staat bekend als de execution context. De JavaScript-runtime houdt een stapel van deze execution contexts bij, en de execution context die bovenaan deze stack aanwezig is, is degene die momenteel wordt uitgevoerd. Het object waarnaar dit verwijst, verandert elke keer dat de execution context wordt gewijzigd.
 
 Als standaard is de execution context van een execution, globaal. Wat betekent dat als een code wordt uitgevoerd als onderdeel van een eenvoudige functieaanroep, dit verwijst naar een globaal object.
+
+### Bronnen
+JavaScript this. (z.d.). Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_this.asp
+
+Gupta, D. (2019, 26 december). Understanding Javascript ‘this’ keyword (Context) - Towards Data Science. Geraadpleegd op 9 maart 2021, van https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
