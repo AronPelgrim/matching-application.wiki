@@ -41,3 +41,6 @@ function fun(){
 } 
 fun(); 
 ```
+
+### Bronnen
+GeeksforGeeks. (2020, 8 januari). JavaScript | Hoisting. Geraadpleegd op 9 maart 2021, van https://www.geeksforgeeks.org/javascript-hoisting/
