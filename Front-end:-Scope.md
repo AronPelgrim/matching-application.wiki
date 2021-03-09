@@ -20,7 +20,7 @@ var volleMaan = true;
 // Initialiseer een globale variable
 let soort = "mens";
 
-if (volleMaan ) {
+if (volleMaan) {
   // Initialiseer een, blok-scoped variable
   let soort = "weerwolf";
   console.log(`Het is volle maan, de soort: ${soort}.`);
