@@ -7,3 +7,12 @@ Variabel hoisting betekent dat de JavaScript-engine de variabeledeclaraties naar
 console.log(counter);
 var counter = 1;
 ```
+
+De eerste regel code veroorzaakt geen fout omdat de JavaScript-engine de variabeledeclaratie naar de bovenkant van het script verplaatst. Eigenlijk leest de JavaScript-engine de code als volgt.
+
+```javascript
+var counter;
+
+console.log(counter);
+counter = 1;
+```
