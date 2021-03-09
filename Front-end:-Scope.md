@@ -29,7 +29,7 @@ if (fullMoon) {
 console.log(`It is not a full moon. Lupin is currently a ${species}.`);
 ```
 ```
-**console log output**
+console log output
 It is a full moon. Lupin is currently a werewolf.
 It is not a full moon. Lupin is currently a human.
 ```
