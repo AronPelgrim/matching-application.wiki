@@ -17,5 +17,6 @@ En vervolgens zet je deze command in de file.
 alias ll="ls -al"
 ```
 
+
 ### Bronnen
 Suh, J. (2015, 12 februari). Terminal/Bash Command-Line Shortcuts with Aliases. Geraadpleegd op 10 maart 2021, van https://jonsuh.com/blog/bash-command-line-shortcuts/
