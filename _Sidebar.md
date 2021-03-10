@@ -6,7 +6,7 @@
 * [Interface](https://github.com/AronPelgrim/matching-application/wiki/Interface)
 * [Git strategy](https://github.com/AronPelgrim/matching-application/wiki/Git-strategy)
 * [Text editor](https://github.com/AronPelgrim/matching-application/wiki/text-editor)
-* [Linters]()
+* [Linters](https://github.com/AronPelgrim/matching-application/wiki/Linters)
 * [CLI]()
 * [Deployment]()
 
