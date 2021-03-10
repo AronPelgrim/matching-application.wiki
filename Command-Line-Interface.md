@@ -4,3 +4,11 @@ Aliases zijn sneltoetsen die goed werken voor eenvoudige opdrachten in de CLI. J
 ```
 alias ll="ls -al"
 ```
+Om deze alias vervolgens te verwijderen moet je de volgende command gebruiken.
+```
+unalias ll
+```
+Het probleem met het instellen van een alias in de CLI is dat het niet permanent is: als je een nieuw venster opent of Terminal herstart, is de alias verdwenen. Om dit op te lossen kan je het volgende doen. 
+```
+nano ~/.bash_profile
+```
