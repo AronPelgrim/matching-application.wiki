@@ -10,3 +10,6 @@ Wanneer je werkt aan een Open Source project, betekent het dat iedereen vrij is 
 
 ### Bronnen
 Chacon, S., & Straub, B. (2014). Pro Git (2de editie). Apress.
+
+Starting an Open Source Project. (z.d.). Geraadpleegd op 10 maart 2021, van https://opensource.guide/starting-a-project/
+
