@@ -11,7 +11,7 @@ Om bekender te worden met de commands van de CLI, heb ik wat onderzoek gedaan na
 3. Creating New File
 ```touch filename.html```
 
-4. Moving Files
+4. Moving Files (Rename)
 ```touch filename.html```
 
 ### Aliases
