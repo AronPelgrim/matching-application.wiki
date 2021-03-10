@@ -15,4 +15,4 @@ Het doel van JSCS, is om ontwikkelaars een middel te bieden om zich aan een bepa
 Omdat ik nog geen ervaring heb met linters, volg ik de menigte en kies ik voor ESlint. Het is bij dit project belangrijk dat je je eigen regels kan instellen bij gebruik. Dat kan met ESlint perfect. Bij een volgend project zou ik best kiezen voor een andere linter, omdat iedere linter waarschijnlijk zijn voordelen heeft.
 
 ### Bronnen
-
+Oskow, K. (2020, 17 november). Top 10 Front-end Linting Tools for Web Development. Geraadpleegd op 10 maart 2021, van https://www.uplers.com/blog/top-10-front-end-linting-tools-web-development/
