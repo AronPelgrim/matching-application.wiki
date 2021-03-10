@@ -7,7 +7,9 @@ User Settings: Instellingen die wereldwijd van toepassing zijn op elk exemplaar 
 Workspace Settings: Instellingen die zijn opgeslagen in jou Workspace en alleen van toepassing zijn wanneer de werkruimte is geopend.
 Om deze settings te maken moet je het volgende doen; ``` File > Preferences > Settings ```. Elke instelling kan worden bewerkt door een checkbox, een input of een drop-down list. Bewerk de tekst of selecteer de optie die je wilt wijzigen in de gewenste instellingen. Als standaard toont VS Code de Settings editor, maar u kunt nog steeds het onderliggende settings.json-bestand bewerken door de Open Settings (JSON) command te gebruiken of door je default settings editor te wijzigen met de instelling workbench.settings.editor. Voor windows is deze zo te bereiken ``` %APPDATA%\Code\User\settings.json ```.
 
+### Bronnen
+Microsoft. (2016, 14 april). Visual Studio Code Themes. Geraadpleegd op 10 maart 2021, van https://code.visualstudio.com/docs/getstarted/themes
 
-
+Microsoft. (2016b, 14 april). Visual Studio Code User and Workspace Settings. Geraadpleegd op 10 maart 2021, van https://code.visualstudio.com/docs/getstarted/settings
 
  
