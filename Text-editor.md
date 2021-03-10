@@ -8,6 +8,8 @@ Workspace Settings: Instellingen die zijn opgeslagen in jou Workspace en alleen 
 Om deze settings te maken moet je het volgende doen; ``` File > Preferences > Settings ```. Elke instelling kan worden bewerkt door een checkbox, een input of een drop-down list. Bewerk de tekst of selecteer de optie die je wilt wijzigen in de gewenste instellingen. Als standaard toont VS Code de Settings editor, maar u kunt nog steeds het onderliggende settings.json-bestand bewerken door de Open Settings (JSON) command te gebruiken of door je default settings editor te wijzigen met de instelling workbench.settings.editor. Voor windows is deze zo te bereiken ``` %APPDATA%\Code\User\settings.json ```.
 
 ## Market place
+Om mijn text editor (VSC) te optimaliseren heb ik gekeken naar een aantal goede extensies op de marketplace. Een aantal extensies die ik heb geinstalleerd zijn een live server om direct resultaat van de code te zien, Git Lens om informatie van je commits naar Git in de code te kunnen bekijken en een Material Icon Theme zodat de juiste icoontjes bij m'n files worden geplaatst voor overzicht.
+![Knipsel](https://user-images.githubusercontent.com/74137185/110656953-bb3d6900-81c0-11eb-8def-0bd622824ae8.JPG)
 
 ### Bronnen
 Microsoft. (2016, 14 april). Visual Studio Code Themes. Geraadpleegd op 10 maart 2021, van https://code.visualstudio.com/docs/getstarted/themes
