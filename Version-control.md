@@ -7,3 +7,6 @@ Het grootste verschil tussen Git en andere VCS, is dat Git elk stukje data overn
 
 ### Open source
 Wanneer je werkt aan een Open Source project, betekent het dat iedereen vrij is om je project voor elk doel te gebruiken, bestuderen, wijzigen en verspreiden. Dit kan erg voordelig zijn met samenwerkingen, omdat iedereen aan zo'n project kan meewerken. Ook kan er zo gemakkelijk gecontroleerd worden op fouten door een andere partij. Elk Open Source project zou een Open source license, README Contributing guidelines en een Code of conduct moeten bevatten. Dit helpt verwachtingen te communiceren en je rechten te beschermen.
+
+### Bronnen
+Chacon, S., & Straub, B. (2014). Pro Git (2de editie). Apress.
