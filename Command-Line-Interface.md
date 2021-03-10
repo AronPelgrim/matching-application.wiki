@@ -1,4 +1,19 @@
 ## Command Line Interface
+### Basis commands
+Om bekender te worden met de commands van de CLI, heb ik wat onderzoek gedaan naar wat goede basis commands die eigenlijk iedereen zou moeten kennen.
+
+1. Change Directory
+```cd ```
+
+2. Create a New Folder
+```mkdir nieuw```
+
+3. Creating New File
+```touch filename.html```
+
+4. Moving Files
+```touch filename.html```
+
 ### Aliases
 Aliases zijn sneltoetsen die goed werken voor eenvoudige opdrachten in de CLI. Je kan een alias instellen om een kortere command te maken. In het onderstaande voorbeeld is te zien hoe je een alias maakt voor de command ```ls -al```.
 ```
