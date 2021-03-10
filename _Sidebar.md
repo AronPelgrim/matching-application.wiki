@@ -7,7 +7,7 @@
 * [Git strategy](https://github.com/AronPelgrim/matching-application/wiki/Git-strategy)
 * [Text editor](https://github.com/AronPelgrim/matching-application/wiki/text-editor)
 * [Linters](https://github.com/AronPelgrim/matching-application/wiki/Linters)
-* [CLI]()
+* [CLI](https://github.com/AronPelgrim/matching-application/wiki/Command-Line-Interface)
 * [Deployment]()
 
 ## Backend
