@@ -13,3 +13,4 @@ Chacon, S., & Straub, B. (2014). Pro Git (2de editie). Apress.
 
 Starting an Open Source Project. (z.d.). Geraadpleegd op 10 maart 2021, van https://opensource.guide/starting-a-project/
 
+The Legal Side of Open Source. (z.d.). Geraadpleegd op 10 maart 2021, van https://opensource.guide/legal/
