@@ -14,6 +14,9 @@ Om bekender te worden met de commands van de CLI, heb ik wat onderzoek gedaan na
 4. Moving Files (& Rename)
 ```mv file.css /bestand``` en voor rename: ```mv index.html about.html```
 
+5. Copying Files
+```cp index.html about.html```
+
 ### Aliases
 Aliases zijn sneltoetsen die goed werken voor eenvoudige opdrachten in de CLI. Je kan een alias instellen om een kortere command te maken. In het onderstaande voorbeeld is te zien hoe je een alias maakt voor de command ```ls -al```.
 ```
