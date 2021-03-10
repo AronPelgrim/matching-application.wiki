@@ -8,4 +8,11 @@ Oorspronkelijk was dit een community-gestuurd project om een ​​meer configur
 ### JSLint
 JSLint is een betrouwbare JavaScript-linting-tool die JSON-tekst en JavaScript-broncode kan verwerken. Het wordt ook geleverd met een configuratie die de best practices van JS volgt. Hoewel JSLint nogal wat opties heeft waaruit u kunt kiezen, kan je er geen aangepaste regels aan toevoegen of functies uitschakelen.
 
+### JSCS
+Het doel van JSCS, is om ontwikkelaars een middel te bieden om zich aan een bepaalde coderingsstijlgidste houden. Het verschilt ook van andere linting-tools omdat het niets doet, tenzij de gebruiker het opdracht geeft om een ​​preset te gebruiken. Met JSCS kan je je eigen aangepaste configuratie maken, maar het heeft ook verschillende voorinstellingen van projecten zoals voorinstellingen voor coderingsstijlen van Google of Wikimedia. Het ondersteunt ook aangepaste rapporteurs en lost je opmaakfouten automatisch op, zodat je ze niet steeds één voor één hoeft te controleren.
+
+### Conclusie
+Omdat ik nog geen ervaring heb met linters, volg ik de menigte en kies ik voor ESlint. Het is bij dit project belangrijk dat je je eigen regels kan instellen bij gebruik. Dat kan met ESlint perfect. Bij een volgend project zou ik best kiezen voor een andere linter, omdat iedere linter waarschijnlijk zijn voordelen heeft.
+
+### Bronnen
 
