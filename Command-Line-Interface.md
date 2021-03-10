@@ -38,3 +38,5 @@ alias ll="ls -al"
 
 ### Bronnen
 Suh, J. (2015, 12 februari). Terminal/Bash Command-Line Shortcuts with Aliases. Geraadpleegd op 10 maart 2021, van https://jonsuh.com/blog/bash-command-line-shortcuts/
+
+Firdaus, T. (2017, 18 november). 10 Basic Command Lines Every Designers Should Know. Geraadpleegd op 10 maart 2021, van https://www.hongkiat.com/blog/web-designers-essential-command-lines/
