@@ -5,4 +5,4 @@
 4. ```Wannneer``` ik mijn profiel aan het bewerken ben, ```wil ik``` informatie over mijn muzieksmaak in kunnen voeren, ```zodat ik``` in een bepaalde genre word geplaatst waarin ik met personen kan matchen.
 5. ```Wanneer``` ik een matching app gebruik, ```wil ik``` personen op een simpele manier een like of dislike kunnen geven, ```zodat ik``` in korte tijd veel matches kan krijgen.
 
-**Gekozen Job Story: 4.**
+**Gekozen Job Story: 4**
