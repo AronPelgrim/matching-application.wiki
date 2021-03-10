@@ -12,7 +12,7 @@ Om bekender te worden met de commands van de CLI, heb ik wat onderzoek gedaan na
 ```touch filename.html```
 
 4. Moving Files (& Rename)
-```mv file.css /bestand``` en voor rename: ```mv index.html about.html```
+```mv file.css /bestand``` rename: ```mv index.html about.html```
 
 5. Copying Files
 ```cp index.html about.html```
