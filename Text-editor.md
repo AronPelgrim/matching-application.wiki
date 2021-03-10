@@ -1,8 +1,14 @@
-## Kleurthema
+## Color Themes
 Om in VS Code een kleurthema te krijgen moet je het volgende doen; ``` File > Preferences > Color Theme ```. Vervolgens krijg je een lijst te zien met verschillende kleurthema's. Ook kan je een thema van de marketplace krijgen. Je installeert deze en start je VS Code opnieuw op, waarna het nieuwe thema beschikbaar zal zijn. Je kunt naar thema's zoeken in het zoekvak Extensies ``` (Ctrl + Shift + X) ``` met behulp van het filter ``` @category: "themes". ``` U kunt uw actieve kleurenthema aanpassen met de ``` workbench.colorCustomizations ``` en ``` editor.tokenColorCustomizations ```. Gebruik ``` editor.tokenColorCustomizations ``` in uw gebruikersinstellingen settings.json-bestand om de syntax highlighting colors van de editor af te stemmen.
 
 ## User and Workspace 
 User Settings: Instellingen die wereldwijd van toepassing zijn op elk exemplaar van VS Code dat u opent.
 Workspace Settings: Instellingen die zijn opgeslagen in jou Workspace en alleen van toepassing zijn wanneer de werkruimte is geopend.
 Om deze settings te maken moet je het volgende doen; ``` File > Preferences > Settings ```. Elke instelling kan worden bewerkt door een checkbox, een input of een drop-down list. Bewerk de tekst of selecteer de optie die je wilt wijzigen in de gewenste instellingen. Als standaard toont VS Code de Settings editor, maar u kunt nog steeds het onderliggende settings.json-bestand bewerken door de Open Settings (JSON) command te gebruiken of door je default settings editor te wijzigen met de instelling workbench.settings.editor. Voor windows is deze zo te bereiken ``` %APPDATA%\Code\User\settings.json ```.
+
+## Mijn code editor
+Ik heb na een aantal color themes uitgeprobeerd te hebben, heb ik besloten om bij het default dark theme te blijven. Het contrast van alle kleuren vind ik hierbij gewoon het beste werken.
+
+![Knipsel](https://user-images.githubusercontent.com/74137185/110647258-f9825a80-81b7-11eb-94db-7169df6769a1.JPG)
+
  
