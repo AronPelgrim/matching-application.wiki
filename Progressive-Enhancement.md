@@ -5,6 +5,8 @@
 
 ## Wat kun je per laag doen?
 
-## Hoe heb ik het gebruikt?
+## Hoe heb ik het toegepast?
+
+## Wat had ik beter kunnen doen?
 
 ## Bronnen
