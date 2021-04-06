@@ -51,11 +51,13 @@ Ook in het team project heb ik geprobeerd zo goed mogelijk de PE strategie in te
 
 Dat gebeurt in een if statement met deze code.
 
-```javascript
+```JavaScript
 likeButton.textContent = 'unlike';
 
 likeButton.textContent = 'like';
 ```
+
+Dit zouden we in het vervolg beter moeten oplossen met bijvoorbeeld een ```POST``` naar een andere pagina. Naast deze ene functionaliteit is ook in het team project de PE goed gelukt.
 
 ## Bronnen
 * freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
