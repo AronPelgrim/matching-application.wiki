@@ -14,9 +14,13 @@ De eerste laag is schone, semantisch correcte HTML. Hierbij worden de juiste HTM
 
 > 02. CSS
 
-De tweede laag is CSS. Hiermee kan de visuele weergave van de inhoud van een website worden aangepast en verbeterd. De scheiding van websites in de drie lagen betekent dat de webontwerpen toegankelijk en bruikbaar moeten zijn voor iedere browser. Het is ook mogelijk om inhoud toe te voegen via CSS, maar dit is dus geen goede gewoonte omdat je je hiermee niet aan PE houdt. Een uitzondering is als deze inhoud niet essentieel is voor het HTML-document en bijvoorbeeld wordt gebruikt als styling. Zoals onderin de afbeelding wordt laten zien, kan je met CSS een extra laag toevoegen, bestaande uit de vormgeving van een HTML document.
+De tweede laag is CSS. Hiermee kan de visuele weergave van de inhoud van een website worden aangepast en verbeterd. De scheiding van websites in de drie lagen betekent dat de webontwerpen toegankelijk en bruikbaar moeten zijn voor iedere browser. Het is ook mogelijk om inhoud toe te voegen via CSS, maar dit is dus geen goede gewoonte omdat je je hiermee niet aan PE houdt. Een uitzondering is als deze inhoud niet essentieel is voor het HTML-document en bijvoorbeeld wordt gebruikt als styling. Zoals onderin de afbeelding wordt laten zien, kan je met CSS een extra laag aan de taart toevoegen, bestaande uit de opmaak.
 
 ![Knipsel2](https://user-images.githubusercontent.com/74137185/113738876-907efb80-96ff-11eb-9b34-325b0150c137.JPG)
+
+> 03. JavaScript
+
+De
 
 ![Knipsel3](https://user-images.githubusercontent.com/74137185/113738927-9a086380-96ff-11eb-809d-8ae2f7d2a846.JPG)
 
