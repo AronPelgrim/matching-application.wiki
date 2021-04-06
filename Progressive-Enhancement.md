@@ -44,10 +44,18 @@ Ik heb geprobeerd zo goed mogelijk de PE strategie in te zetten in het individue
 Door hier goed op te letten en dit toe te passen in alle HTML doucementen is het me gelukt om een sterke basis te vormen. Bij deze basis heb ik een laag CSS toegevoegd om de vormgeving te verbeteren. Verder heb ik geen JavaScript toegevoegd. Dit maakt in principe niet uit omdat dit dus niet noodzaklijk is voor de bruikbaarheid van de website. 
 
 ## Wat had ik beter kunnen doen?
-Ook in het team project heb ik geprobeerd zo goed mogelijk de PE strategie in te zetten. Dit is over het alegemeen ook goed gelukt, behalve dat er één functionaliteit is toegevoegd die niet meer werkt op het moment dat de JavaScript wordt weggehaald.
+Ook in het team project heb ik geprobeerd zo goed mogelijk de PE strategie in te zetten. Dit is over het alegemeen ook goed gelukt, behalve dat er één functionaliteit is toegevoegd die niet meer werkt op het moment dat de JavaScript wordt uitgezet. Namelijk de like button. Deze hoort namelijk over te schakelen naar "dislike" of "like" (afhankelijk van de status) als feedback naar de gebruiker zoals in de afbeeldingen is te zien. 
 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/113758209-dfcf2700-9713-11eb-8c21-3310e08245c5.JPG)
 ![Knipsel2](https://user-images.githubusercontent.com/74137185/113758213-dfcf2700-9713-11eb-800a-841334d8e195.JPG)
+
+Dat gebeurt in een if statement met deze code.
+
+```javascript
+likeButton.textContent = 'unlike';
+
+likeButton.textContent = 'like';
+```
 
 ## Bronnen
 * freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
