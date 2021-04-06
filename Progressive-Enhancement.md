@@ -8,9 +8,9 @@ Er zijn meerdere voordelen te noemen van het gebruik van PE. Zoals ik al zei ric
 ## Wat kun je per laag doen?
 PE kan worden onderverdeeld in drie verschillende lagen. 
 
-> derverdeeld in drie verschillende lagen. 
+1. De eerste laag is schone, semantisch correcte HTML. Hierbij worden de juiste HTML tags gebruikt voor de juiste content en wordt er gezorgd dat alle inhoud wordt ingeladen via normale hyperlinks. Zodat alle inhoud altijd die moet worden getoond, (ook inhoud via bijvoorbeeld Ajax) ook word ingeladen als de CSS en JavaScript niet werkt.
 
-> ![Knipsel](https://user-images.githubusercontent.com/74137185/113738633-5d3c6c80-96ff-11eb-9579-fb10f274a6ea.JPG)
+![Knipsel](https://user-images.githubusercontent.com/74137185/113738633-5d3c6c80-96ff-11eb-9579-fb10f274a6ea.JPG)
 
 ![Knipsel2](https://user-images.githubusercontent.com/74137185/113738876-907efb80-96ff-11eb-9b34-325b0150c137.JPG)
 
