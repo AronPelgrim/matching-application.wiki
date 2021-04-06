@@ -6,7 +6,7 @@ Progressive Enhancement (PE) is een strategie die je kan inzetten voor webdesign
 Er zijn meerdere voordelen te noemen van het gebruik van PE. Zoals ik al zei richt je je met PE op een sterke fundering. Je kan er zo voor zorgen dat je complexe functionaliteiten kan bouwen, zonder dat je je zorgen hoeft te maken over de basis. Als je die sterke basis overslaat en je maakt een complexe fucntionaliteit, kan je er later bijvoorbeeld achter komen dat deze niet op alle browsers werkt. Doordat je dit soort ongein niet zo snel zal tegenkomen als je PE gebruikt, wordt de onderhoud van de website een stuk beter.
 
 ## Wat zijn de verschillende lagen?
-1. De eerste laag is schone, semantisch correcte HTML. Hierbij worden de juiste HTML tags gebruikt voor de juiste content en wordt er gezorgd dat alle inhoud wordt ingeladen via normale hyperlinks, zodat alle inhoud die moet worden ingeladen, ook werkt als de CSS en JavaScript niet uit staat. Deze laag moet dus zorgen voor de sterke basis, zoals onderin de afbeelding wordt laten zien.
+1. De eerste laag is schone, semantisch correcte HTML. Hierbij worden de juiste HTML tags gebruikt voor de juiste content en wordt er gezorgd dat alle inhoud wordt ingeladen via normale hyperlinks, zodat alle inhoud die moet worden ingeladen, ook werkt als de CSS en JavaScript uit staat. Deze laag moet dus zorgen voor de sterke basis, zoals onderin de afbeelding wordt laten zien.
 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/113738633-5d3c6c80-96ff-11eb-9579-fb10f274a6ea.JPG)
 
