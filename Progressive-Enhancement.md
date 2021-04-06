@@ -30,3 +30,8 @@ De derde laag is JavaScript. Hiermee kan het gedrag van de websites worden bepaa
 ## Wat had ik beter kunnen doen?
 
 ## Bronnen
+* freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+* Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+* February 11, B. W. C. O. (2018, 19 november). Progressive Enhancement 101: Overview and Best Practices. WebFX Blog. https://www.webfx.com/blog/web-design/progressive-enhancement/
+* Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Shopify. https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
+* (2017). [Illustratie Progressive Enhancement]. What is Progressive Enhancement and Why Should You Care? Geraadpleegd van https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
