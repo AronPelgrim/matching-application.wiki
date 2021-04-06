@@ -41,9 +41,12 @@ Ik heb geprobeerd zo goed mogelijk de PE strategie in te zetten in het individue
         </main>
 ```
 
-Door hier goed op te letten, is het me gelukt om een sterke basis te vormen. Over deze basis heb ik een laag CSS toegevoegd om de vormgeving te verbeteren. Verder heb ik geen JavaScript toegevoegd. Dit maakt in principe niet uit omdat dit dus niet noodzaklijk is voor de bruikbaarheid van de website. 
+Door hier goed op te letten en dit toe te passen in alle HTML doucementen is het me gelukt om een sterke basis te vormen. Bij deze basis heb ik een laag CSS toegevoegd om de vormgeving te verbeteren. Verder heb ik geen JavaScript toegevoegd. Dit maakt in principe niet uit omdat dit dus niet noodzaklijk is voor de bruikbaarheid van de website. 
 
 ## Wat had ik beter kunnen doen?
+Ook in het team project heb ik geprobeerd zo goed mogelijk de PE strategie in te zetten. Dit is over het alegemeen ook goed gelukt, behalve dat er één functionaliteit is toegevoegd die niet meer werkt op het moment dat de JavaScript wordt weggehaald.
+
+![Naamloos-1](https://user-images.githubusercontent.com/74137185/113757981-95e64100-9713-11eb-8a13-e285f5bf2695.jpg)
 
 ## Bronnen
 * freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
