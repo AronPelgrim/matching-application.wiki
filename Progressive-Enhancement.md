@@ -25,7 +25,23 @@ De derde laag is JavaScript. Hiermee kan het gedrag van de websites worden bepaa
 ![Knipsel3](https://user-images.githubusercontent.com/74137185/113738927-9a086380-96ff-11eb-809d-8ae2f7d2a846.JPG)
 
 ## Hoe heb ik het toegepast?
+Ik heb geprobeerd zo goed mogelijk de PE strategie in te zetten in het project. Om te beginnen bewaar ik de drie lagen in gescheiden documenten. Ik heb eerst gekeken hoe ik de HTML goed zou kunnen opbouwen, zodat de website goed zou werken als ik de CSS en JavaScript zou weghalen. Dat heb ik gedaan door de HTML semantisch correct op te bouwen, zoals ik in het voorbeeld laat zien. 
 
+```html
+    <%- include('../partials/header') %>
+        <main id = "index">
+            <section>
+                <h1>Nummer toevoegen</h1>
+                <form method="POST" action="/index">
+                    <input type="text" id="title" name="title" placeholder="Titel" required />
+                    <input type="text" id="artist" name="artist" placeholder="Artiest" required />
+                    <input type="text" id="genre" name="genre" placeholder="Genre" required />
+                    <input type="submit" value="Toevoegen" />
+                </form>
+            </section>
+        </main>
+    <%- include('../partials/footer') %>
+```
 
 ## Wat had ik beter kunnen doen?
 
