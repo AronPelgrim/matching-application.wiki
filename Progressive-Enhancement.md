@@ -8,7 +8,7 @@ Er zijn meerdere voordelen te noemen van het gebruik van PE. Zoals ik al zei ric
 ## Wat kun je per laag doen?
 PE kan worden 
 
-![Knipsel](https://user-images.githubusercontent.com/74137185/113738633-5d3c6c80-96ff-11eb-9579-fb10f274a6ea.JPG)
+> ![Knipsel](https://user-images.githubusercontent.com/74137185/113738633-5d3c6c80-96ff-11eb-9579-fb10f274a6ea.JPG)
 
 ![Knipsel2](https://user-images.githubusercontent.com/74137185/113738876-907efb80-96ff-11eb-9b34-325b0150c137.JPG)
 
