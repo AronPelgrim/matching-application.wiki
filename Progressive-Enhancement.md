@@ -7,11 +7,13 @@ Er zijn meerdere voordelen te noemen van het gebruik van PE. Zoals ik al zei ric
 
 ## Wat zijn de verschillende lagen?
 > 01. HTML
+
 De eerste laag is schone, semantisch correcte HTML. Hierbij worden de juiste HTML tags gebruikt voor de juiste content en wordt er gezorgd dat alle inhoud wordt ingeladen via normale hyperlinks, zodat alle inhoud die moet worden ingeladen, ook werkt als de CSS en JavaScript uit staat. Deze laag moet dus zorgen voor de sterke basis. Zoals onderin de afbeelding wordt laten zien als voorbeeld, je taart kan er fantastisch uitzien maar zonder goede basis ben je nergens.
 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/113738633-5d3c6c80-96ff-11eb-9579-fb10f274a6ea.JPG)
 
 > 02. CSS
+
 De tweede laag is CSS. Hiermee kan de visuele weergave van de inhoud van een website worden aangepast en verbeterd. De scheiding van websites in de drie lagen betekent dat de webontwerpen toegankelijk en bruikbaar moeten zijn voor iedere browser. Het is ook mogelijk om inhoud toe te voegen via CSS, maar dit is dus geen goede gewoonte omdat je je hiermee niet aan PE houdt. Een uitzondering is als deze inhoud niet essentieel is voor het HTML-document en bijvoorbeeld wordt gebruikt als styling. Zoals onderin de afbeelding wordt laten zien, kan je met CSS een extra laag toevoegen, bestaande uit de vormgeving van een HTML document.
 
 ![Knipsel2](https://user-images.githubusercontent.com/74137185/113738876-907efb80-96ff-11eb-9b34-325b0150c137.JPG)
