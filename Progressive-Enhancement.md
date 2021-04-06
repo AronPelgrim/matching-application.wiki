@@ -7,6 +7,7 @@ Er zijn meerdere voordelen te noemen van het gebruik van PE. Zoals ik al zei ric
 
 ## Wat zijn de verschillende lagen?
 1. De eerste laag is schone, semantisch correcte HTML. Hierbij worden de juiste HTML tags gebruikt voor de juiste content en wordt er gezorgd dat alle inhoud wordt ingeladen via normale hyperlinks, zodat alle inhoud die moet worden ingeladen, ook werkt als de CSS en JavaScript niet uit staat. Deze laag moet dus zorgen voor de sterke basis, zoals onderin de afbeelding wordt laten zien.
+
 ![Knipsel](https://user-images.githubusercontent.com/74137185/113738633-5d3c6c80-96ff-11eb-9579-fb10f274a6ea.JPG)
 
 ![Knipsel2](https://user-images.githubusercontent.com/74137185/113738876-907efb80-96ff-11eb-9b34-325b0150c137.JPG)
