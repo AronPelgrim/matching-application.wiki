@@ -49,7 +49,7 @@ Ook in het team project heb ik geprobeerd zo goed mogelijk de PE strategie in te
 ![Knipsel](https://user-images.githubusercontent.com/74137185/113758209-dfcf2700-9713-11eb-8c21-3310e08245c5.JPG)
 ![Knipsel2](https://user-images.githubusercontent.com/74137185/113758213-dfcf2700-9713-11eb-800a-841334d8e195.JPG)
 
-Dat gebeurt in een if statement met deze code.
+Dat gebeurt in een ```if statement``` met deze code.
 
 ```JavaScript
 likeButton.textContent = 'unlike';
