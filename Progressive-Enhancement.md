@@ -10,6 +10,10 @@ PE kan worden
 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/113738633-5d3c6c80-96ff-11eb-9579-fb10f274a6ea.JPG)
 
+![Knipsel2](https://user-images.githubusercontent.com/74137185/113738876-907efb80-96ff-11eb-9b34-325b0150c137.JPG)
+
+![Knipsel3](https://user-images.githubusercontent.com/74137185/113738927-9a086380-96ff-11eb-809d-8ae2f7d2a846.JPG)
+
 
 ## Hoe heb ik het toegepast?
 
