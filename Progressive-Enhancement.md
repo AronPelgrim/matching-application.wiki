@@ -6,9 +6,11 @@ Progressive Enhancement (PE) is een strategie die je kan inzetten voor webdesign
 Er zijn meerdere voordelen te noemen van het gebruik van PE. Zoals ik al zei richt je je met PE op een sterke fundering. Je kan er zo voor zorgen dat je complexe functionaliteiten kan bouwen, zonder dat je je zorgen hoeft te maken over de basis. Als je die sterke basis overslaat en je maakt een complexe fucntionaliteit, kan je er later bijvoorbeeld achter komen dat deze niet op alle browsers werkt. Doordat je dit soort ongein niet zo snel zal tegenkomen als je PE gebruikt, wordt de onderhoud van de website een stuk beter.
 
 ## Wat zijn de verschillende lagen?
-1. De eerste laag is schone, semantisch correcte HTML. Hierbij worden de juiste HTML tags gebruikt voor de juiste content en wordt er gezorgd dat alle inhoud wordt ingeladen via normale hyperlinks, zodat alle inhoud die moet worden ingeladen, ook werkt als de CSS en JavaScript uit staat. Deze laag moet dus zorgen voor de sterke basis, zoals onderin de afbeelding wordt laten zien.
+1. De eerste laag is schone, semantisch correcte HTML. Hierbij worden de juiste HTML tags gebruikt voor de juiste content en wordt er gezorgd dat alle inhoud wordt ingeladen via normale hyperlinks, zodat alle inhoud die moet worden ingeladen, ook werkt als de CSS en JavaScript uit staat. Deze laag moet dus zorgen voor de sterke basis. Zoals onderin de afbeelding wordt laten zien als voorbeeld, je taart kan er fantastisch uitzien maar zonder goede basis ben je nergens.
 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/113738633-5d3c6c80-96ff-11eb-9579-fb10f274a6ea.JPG)
+
+2. De tweede laag is CSS. Hiermee kan de visuele weergave van de inhoud van een website worden aangepast en verbeterd. De scheiding van websites in de drie lagen betekent dat de webontwerpen toegankelijk en bruikbaar moeten zijn voor iedere browser. Het is ook mogelijk om inhoud toe te voegen via CSS, maar dit is dus geen goede gewoonte omdat je je hiermee niet aan PE houdt. Een uitzondering is als deze inhoud niet essentieel is voor het HTML-document en bijvoorbeeld wordt gebruikt als styling. Zoals onderin de afbeelding wordt laten zien, kan je met CSS een extra laag toevoegen, bestaande uit de vormgeving van een HTML document.
 
 ![Knipsel2](https://user-images.githubusercontent.com/74137185/113738876-907efb80-96ff-11eb-9b34-325b0150c137.JPG)
 
