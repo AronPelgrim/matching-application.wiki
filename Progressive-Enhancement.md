@@ -20,10 +20,9 @@ De tweede laag is CSS. Hiermee kan de visuele weergave van de inhoud van een web
 
 > 03. JavaScript
 
-De
+De derde laag is JavaScript. Hiermee kan het gedrag van de websites worden bepaald en aangepast waardoor er een verbeterde gebruikservaring kan worden geboden. Hierdoor kunnen dus complexe functionaliteiten worden toegevoegd aan een website, als extra laag op die sterke basis. In de afbeelding onderin wordt dit ook laten zien. Door het gedrag van de kaarsen wordt er extra functionaliteit toegevoegd aan de taart.
 
 ![Knipsel3](https://user-images.githubusercontent.com/74137185/113738927-9a086380-96ff-11eb-809d-8ae2f7d2a846.JPG)
-
 
 ## Hoe heb ik het toegepast?
 
