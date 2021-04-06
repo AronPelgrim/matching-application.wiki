@@ -25,11 +25,10 @@ De derde laag is JavaScript. Hiermee kan het gedrag van de websites worden bepaa
 ![Knipsel3](https://user-images.githubusercontent.com/74137185/113738927-9a086380-96ff-11eb-809d-8ae2f7d2a846.JPG)
 
 ## Hoe heb ik het toegepast?
-Ik heb geprobeerd zo goed mogelijk de PE strategie in te zetten in het project. Om te beginnen bewaar ik de drie lagen in gescheiden documenten. Ik heb eerst gekeken hoe ik de HTML goed zou kunnen opbouwen, zodat de website goed zou werken als ik de CSS en JavaScript zou weghalen. Dat heb ik gedaan door de HTML semantisch correct op te bouwen, zoals ik in het voorbeeld laat zien. 
+Ik heb geprobeerd zo goed mogelijk de PE strategie in te zetten in het individuele project. Om te beginnen bewaar ik de drie lagen in gescheiden documenten. Ik heb eerst gekeken hoe ik de HTML goed zou kunnen opbouwen, zodat de website goed zou werken als ik de CSS en JavaScript zou weghalen. Dat heb ik gedaan door de HTML semantisch correct op te bouwen, zoals ik in het voorbeeld laat zien. 
 
 ```html
-    <%- include('../partials/header') %>
-        <main id = "index">
+        <main id="index">
             <section>
                 <h1>Nummer toevoegen</h1>
                 <form method="POST" action="/index">
@@ -40,8 +39,9 @@ Ik heb geprobeerd zo goed mogelijk de PE strategie in te zetten in het project. 
                 </form>
             </section>
         </main>
-    <%- include('../partials/footer') %>
 ```
+
+Door hier goed op te letten, is het me gelukt om een sterke basis te vormen. Over deze basis heb ik een laag CSS toegevoegd om de vormgeving te verbeteren. Verder heb ik geen JavaScript toegevoegd. Dit maakt in principe niet uit omdat dit dus niet noodzaklijk is voor de bruikbaarheid van de website. 
 
 ## Wat had ik beter kunnen doen?
 
