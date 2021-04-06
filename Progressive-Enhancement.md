@@ -1,6 +1,6 @@
-## Progressive Enhancement 
-### Wat is het?
+# Progressive Enhancement 
+## Wat is het?
 
-### Waarom wordt het gebruikt?
+## Waarom wordt het gebruikt?
 
-### Hoe heb ik het gebruikt?
+## Hoe heb ik het gebruikt?
