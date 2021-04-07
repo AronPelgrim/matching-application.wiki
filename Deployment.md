@@ -9,6 +9,7 @@ Music Matching is nu zo goed als klaar. Hij werkt goed op mijn localhost, maar i
 5. Ik heb Git gelinkt met Heroku door handmatig de Git repository link in de Heroku settings te zetten.
 6. Ik heb een Procfile aangemaakt met "web: node index.js" als instructie aan Heroku om mijn app op te starten.
 7. In mijn indexs.js heb ik "process.env.PORT" bij de PORT gezet voor het PORT nummer dat Heroku geeft.
+8. Ik heb het nieuwe IP adres van Heroku gewhitelist in MongoDB.
 
 ## Wat ging er fout?
 Wat mij nooit is gelukt, is het linken van mijn Git aan Heroku door middel van de CLI. Dit gedeelte werkte in principe wel, maar mijn app is met deze methode nooit succesvol gedeployed. Na dit meerdere malen geprobeerd te hebben kwam ik er dus achter dat je de Git repository ook handmatig kan linken, door je URL in de Heroku settings te plaatsen. Dit werkte dus wel want de app is succesvol gedeployed. Het voordeel van deze methode is dat de app automatisch wordt geupdate, op het moment dat er eventuele updates zijn, zonder dit te hoeven pushen naar Heroku.
