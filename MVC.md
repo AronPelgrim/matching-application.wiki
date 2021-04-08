@@ -54,5 +54,39 @@ Zoals je kan zien is dit heel onoverzichtelijk, daarom heb ik MVC toegepast. Ik 
 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/114035462-681e0b00-987f-11eb-9728-f552c404e449.JPG)
 
+Door deze scheiding is mijn ```index.js``` een stuk overzichtelijker en kan je de app makkelijker vergroten.
+
+```javascript
+const express = require('express');
+
+const app = express();
+const PORT = process.env.PORT || 3000;
+const ejs = require('ejs');
+const mongoose = require('mongoose');
+
+const router = require('./routes/routes');
+require('dotenv/config');
+
+// Gebruik van static files map public
+app.use(express.static('public'));
+
+// Laat de juiste view route zien
+app.set('views', './views/pages');
+// Gebruik van EJS
+app.set('view engine', 'ejs');
+
+// Gebruik router van router.js bestand
+app.use(router);
+
+// Database connectie
+mongoose.connect(
+     process.env.DB_CONNECTION,
+     { useNewUrlParser: true, useUnifiedTopology: true },
+     () => console.log('connected to db'),
+     app.listen(PORT)
+);
+
+```
+
 ## Bronnen
 * Solution, S. (2018, 4 juni). Why MVC Architecture? - Socratic Solution. Medium. https://medium.com/@socraticsol/why-mvc-architecture-e833e28e0c76
