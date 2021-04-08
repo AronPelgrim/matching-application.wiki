@@ -1,5 +1,6 @@
 # MVC
 ## Wat is het?
+MVC is een afkorting voor Model, View en Controller. Het is een architectuur dat kan worden gebruikt voor software development. Zonder MVC zou je alle code van een applicatie in één document schrijven. Dit is niet bepaald handig omdat dat ene document wordt zo onoverzichtelijk wordt dat de onderhoudbaarheid, testbaarheid en schaalbaarheid van de applicatie een stuk vermindert.
 
 ## Hoe heb ik het gebruikt?
 
