@@ -70,7 +70,11 @@ npx install-peerdeps --dev eslint-config-wesbos
 ### Hoe werkt het in mijn VScode?
 Nadat ik alle stappen had  gevolgd werkt zowel prettier als ESlint top, ik krijg een foutmeldingen en waarschuwingen als ik iets verkeerd doe in de code en als ik de code niet netjes schrijf. Op het moment dat ik het bestand save wordt dit gefixt. 
 
+Deze code:
+![Knipsel](https://user-images.githubusercontent.com/74137185/114020954-6ef15180-9870-11eb-8fc2-68a16ed9c6ff.JPG)
 
+Wordt dus dit.
+![Knipsel2](https://user-images.githubusercontent.com/74137185/114020958-6f89e800-9870-11eb-8fca-201f01e00574.JPG)
 
 ## Bronnen
 * Oskow, K. (2020, 17 november). Top 10 Front-end Linting Tools for Web Development. Geraadpleegd op 10 maart 2021, van https://www.uplers.com/blog/top-10-front-end-linting-tools-web-development/
