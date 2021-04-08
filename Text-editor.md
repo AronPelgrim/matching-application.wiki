@@ -12,9 +12,7 @@ Om mijn text editor (VSC) te optimaliseren heb ik gekeken naar een aantal goede 
 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/110656953-bb3d6900-81c0-11eb-8def-0bd622824ae8.JPG)
 
-### Bronnen
-Microsoft. (2016, 14 april). Visual Studio Code Themes. Geraadpleegd op 10 maart 2021, van https://code.visualstudio.com/docs/getstarted/themes
-
-Microsoft. (2016b, 14 april). Visual Studio Code User and Workspace Settings. Geraadpleegd op 10 maart 2021, van https://code.visualstudio.com/docs/getstarted/settings
-
-Visual Studio Marketplace. (z.d.). Geraadpleegd op 10 maart 2021, van https://marketplace.visualstudio.com/
+## Bronnen
+* Microsoft. (2016, 14 april). Visual Studio Code Themes. Geraadpleegd op 10 maart 2021, van https://code.visualstudio.com/docs/getstarted/themes
+* Microsoft. (2016b, 14 april). Visual Studio Code User and Workspace Settings. Geraadpleegd op 10 maart 2021, van https://code.visualstudio.com/docs/getstarted/settings
+* Visual Studio Marketplace. (z.d.). Geraadpleegd op 10 maart 2021, van https://marketplace.visualstudio.com/
