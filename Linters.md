@@ -20,6 +20,14 @@ Om zowel ESlint als Prettier te installeren, heb ik de tutorial van Wes Bos geke
 ### Welke stappen heb ik gevolgd?
 1. Ik ben begonnen met het aanmaken van een .eslintrc file.
 2. Ik heb de volgende command uigevoerd om de juiste packages te installeren ```npx install-peerdeps --dev eslint-config-wesbos```.
+3. In de .eslintrc file heb ik een aantal regels code gezet om gebruik te maken van de setup van Wes bos. 
+```
+{
+  "extends": [
+    "wesbos"
+  ]
+}
+```
 
 ### Hoe werkt het in mijn VScode?
 
