@@ -28,6 +28,26 @@ Om zowel ESlint als Prettier te installeren, heb ik de tutorial van Wes Bos geke
   ]
 }
 ```
+4. Vervolgens wil ik een aantal regels customizen, en dat heb ik gedaan door dit in de .eslintrc toe te voegen. Ik heb bijvoorbeeld de regel no-console uitgeschakeld en no-unused-vars voor ESlint. Ik gebruik de console.log namelijk wel en niet alleen voor debuggen en ik declareer ook een aantal variabelen die ik daarna niet gebruik. Door daar 0 te zetten geeft ESlint me geen error en ook geen warning. Verder heb ik nog wat regels voor prettier aangepast.
+```
+{
+  "extends": [
+    "wesbos"
+  ],
+  "rules": {
+    "no-console": 0,
+    "no-unused-vars": 0,
+    "prettier/prettier": [
+      "error",
+      {
+        "singleQuote": true,
+        "printWidth": 120,
+        "tabWidth": 5
+      }
+    ]
+  }
+}
+```
 
 ### Hoe werkt het in mijn VScode?
 
