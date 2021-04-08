@@ -13,3 +13,7 @@ Music Matching is nu zo goed als klaar. Hij werkt goed op mijn localhost, maar i
 
 ## Wat ging er fout?
 Wat mij nooit is gelukt, is het linken van mijn Git aan Heroku door middel van de CLI. Dit gedeelte heb ik wel geprobeerd, maar mijn app is met deze methode nooit succesvol gedeployed. Na dit meerdere malen geprobeerd te hebben kwam ik er dus achter dat je de Git repository ook handmatig kan linken, door je URL in de Heroku settings te plaatsen. Dit werkte dus wel want de app is succesvol gedeployed. Het voordeel van deze methode is dat de app automatisch wordt geupdate, op het moment dat er eventuele updates zijn, zonder dit te hoeven pushen naar Heroku.
+
+## Bronnen
+* Jonny Kalambay. (2018, 21 juli). Deploy your first App with Heroku and Node.js [Video]. YouTube. https://www.youtube.com/watch?v=MxfxiR8TVNU
+* Getting Started on Heroku with Node.js | Heroku Dev Center. (z.d.). Heroku. Geraadpleegd op 8 april 2021, van https://devcenter.heroku.com/articles/getting-started-with-nodejs
