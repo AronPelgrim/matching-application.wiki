@@ -54,7 +54,7 @@ Zoals je kan zien is dit heel onoverzichtelijk, daarom heb ik MVC toegepast. Ik 
 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/114035462-681e0b00-987f-11eb-9728-f552c404e449.JPG)
 
-Door deze scheiding is mijn ```index.js``` een stuk overzichtelijker en kan je de app makkelijker vergroten.
+Door deze scheiding is mijn ```index.js``` een stuk overzichtelijker en kan je de app makkelijker vergroten. In het onderstaande voorbeeld is mijn app bijvoorbeeld al een stuk uitgebreider dan de bovenstaade code.
 
 ```javascript
 const express = require('express');
