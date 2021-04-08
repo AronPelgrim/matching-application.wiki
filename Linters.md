@@ -25,7 +25,7 @@ Om zowel ESlint als Prettier te installeren, heb ik de tutorial van Wes Bos geke
 npx install-peerdeps --dev eslint-config-wesbos
 ```
 4. In de ```.eslintrc``` file heb ik een aantal regels code gezet om gebruik te maken van de setup van Wes bos. 
-```
+```json
 {
   "extends": [
     "wesbos"
@@ -53,23 +53,18 @@ npx install-peerdeps --dev eslint-config-wesbos
 }
 ```
 6. Om ervoor te zorgen dat VS code het linten en formatten voor mij gaat doen, moet ik nog een paar regels code in de ```settings.json``` zetten. 
-```
-"editor.formatOnSave": true,
-// turn it off for JS and JSX, we will do this via eslint
-"[javascript]": {
-  "editor.formatOnSave": false
-},
-"[javascriptreact]": {
-  "editor.formatOnSave": false
-},
-// show eslint icon at bottom toolbar
-"eslint.alwaysShowStatus": true,
-// tell the ESLint plugin to run on save
-"editor.codeActionsOnSave": {
-  "source.fixAll": true
-},
-// Optional BUT IMPORTANT: If you have the prettier extension enabled for other languages like CSS and HTML, turn it off for JS since we are doing it through Eslint already
-"prettier.disableLanguages": ["javascript", "javascriptreact"],
+```json
+{
+    "launch": {
+        "configurations": [],
+        "compounds": []
+    },
+    "editor.formatOnSave": true,
+    "eslint.alwaysShowStatus": true,
+    "editor.codeActionsOnSave": {
+        "source.fixAll": true
+    },
+}
 ```
 
 ### Hoe werkt het in mijn VScode?
