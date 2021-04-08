@@ -1,8 +1,55 @@
 # MVC
 ## Wat is het?
-MVC is een afkorting voor Model, View en Controller. Het is een architectuur dat kan worden gebruikt voor software development. Zonder MVC zou je alle code van een applicatie in één document schrijven. Dit is niet bepaald handig omdat dat ene document wordt zo onoverzichtelijk wordt dat de onderhoudbaarheid, testbaarheid en schaalbaarheid van de applicatie een stuk vermindert. Met MVC is het dus mogelijk om de verschillende onderdelen van een applicatie te scheiden. Het Model slaat data en de bijbehorende gegevens op en beheert het. 
+MVC is een afkorting voor Model, View en Controller. Het is een architectuur dat kan worden gebruikt voor software development. Zonder MVC zou je alle code onderdelen van een applicatie in één document schrijven. Dit is niet bepaald handig omdat dat ene document wordt zo onoverzichtelijk wordt dat de onderhoudbaarheid, testbaarheid en schaalbaarheid van de applicatie een stuk vermindert. Met MVC is het dus mogelijk om de verschillende onderdelen van een applicatie te scheiden. Het Model slaat data en de bijbehorende gegevens op en beheert het. De Views zijn de onderdelen die de user interface van een applicatie weergeven. De Controller verbindt het Model en de Views. De Controller gebruikt namelijk de input van de views en gebruikt dit om een aanvraag te maken naar het Model en het Model geeft die data. De controller neemt die data van het Model en stuurt het naar de Views zodat de gebruiker het kan zien.
 
 ## Hoe heb ik het gebruikt?
+Zoals ik al zei, zonder MVC zou je alle code onderdelen van een applicatie in één document schrijven. Omdat ik aan het begin van het project nog weinig kennis had van MVC, was dit wel hoe het er bij mij aan toe ging. De meeste code stond in mijn ```index.js``` zoals hieronder.
+```javascript
+const express = require('express');
+const bodyParser = require('body-parser');
+const app = express();
+const PORT = 3000;
+const ejs = require('ejs');
+const mongoose = require('mongoose');
+require('dotenv/config');
+const Nummers = require('./models/nummers');
+app.use(bodyParser.urlencoded({ extended: true }));
+app.use(bodyParser.json());
+app.use(express.static('public'));
+app.set('views', './views/pages');
+app.set('view engine', 'ejs');
+app.get('', (req, res) => {
+        res.render('index.ejs');
+});
+app.get('/matching', (req, res) => {
+        res.render('matching.ejs');
+});
+app.post('/index', (req, res) => {
+        const nummer = new Nummers(req.body);
+        nummer.save().then((result) => {
+                res.redirect('/');
+        });
+});
+app.get('/alleNummers', (req, res) => {
+        Nummers.find()
+                .then((result) => {
+                        res.send(result);
+                })
+                .catch((err) => {
+                        console.log(err);
+                });
+});
+app.use((req, res) => {
+        res.status(404).send('Sorry, deze pagina bestaat niet');
+});
+mongoose.connect(
+        process.env.DB_CONNECTION,
+        { useNewUrlParser: true, useUnifiedTopology: true },
+        () => console.log('connected to db'),
+        app.listen(PORT)
+);
+```
+
 
 ## Bronnen
 * Solution, S. (2018, 4 juni). Why MVC Architecture? - Socratic Solution. Medium. https://medium.com/@socraticsol/why-mvc-architecture-e833e28e0c76
