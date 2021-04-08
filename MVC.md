@@ -50,6 +50,7 @@ mongoose.connect(
 );
 ```
 
+Zoals je kan zien is dit heel onoverzichtelijk, daarom heb ik MVC toegepast. Ik heb een ```views``` map aangemaakt met alle EJS pagina's, ik heb een map ```models``` aangemaakt met daarin het modelschema van de nummers. Verder heb ik als Controller de map ```routes``` aangemaakt met de benodigde code. Je zou dit nog verder kunnen scheiden door de routes van de Controller te scheiden, maar mijn code was niet zodanig groot dat dit nodig was.
 
 ## Bronnen
 * Solution, S. (2018, 4 juni). Why MVC Architecture? - Socratic Solution. Medium. https://medium.com/@socraticsol/why-mvc-architecture-e833e28e0c76
