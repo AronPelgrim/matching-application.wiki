@@ -10,8 +10,6 @@ Om deze settings te maken moet je het volgende doen; ``` File > Preferences > Se
 ## Market place
 Om mijn text editor (VSC) te optimaliseren heb ik gekeken naar een aantal goede extensies op de marketplace. Een aantal extensies die ik heb geinstalleerd zijn een live server om direct resultaat van de code te zien, Git Lens om informatie van je commits naar Git in de code te kunnen bekijken en een Material Icon Theme zodat de juiste icoontjes bij m'n files worden geplaatst voor overzicht. Ook heb ik de EJS language support geinstalleerd waarmee je met shortcuts, EJS code snippets kan maken, erg handig als je nieuw bent met deze taal.
 
-![Knipsel](https://user-images.githubusercontent.com/74137185/110656953-bb3d6900-81c0-11eb-8def-0bd622824ae8.JPG)
-
 ## Bronnen
 * Microsoft. (2016, 14 april). Visual Studio Code Themes. Geraadpleegd op 10 maart 2021, van https://code.visualstudio.com/docs/getstarted/themes
 * Microsoft. (2016b, 14 april). Visual Studio Code User and Workspace Settings. Geraadpleegd op 10 maart 2021, van https://code.visualstudio.com/docs/getstarted/settings
