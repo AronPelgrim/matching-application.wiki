@@ -71,7 +71,6 @@ npx install-peerdeps --dev eslint-config-wesbos
 Nadat ik alle stappen had  gevolgd werkt zowel prettier als ESlint top, ik krijg een foutmeldingen en waarschuwingen als ik iets verkeerd doe in de code en als ik de code niet netjes schrijf. Op het moment dat ik het bestand save wordt dit gefixt. 
 
 **Deze code:**
-***
 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/114020954-6ef15180-9870-11eb-8fc2-68a16ed9c6ff.JPG)
 
