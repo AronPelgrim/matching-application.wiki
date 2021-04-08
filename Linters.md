@@ -74,7 +74,7 @@ Nadat ik alle stappen had  gevolgd werkt zowel prettier als ESlint top, ik krijg
 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/114020954-6ef15180-9870-11eb-8fc2-68a16ed9c6ff.JPG)
 
-**Wordt dus dit op het moment dat ik het bastand save.**
+**Wordt dus dit op het moment dat ik het bestand save.**
 
 ![Knipsel2](https://user-images.githubusercontent.com/74137185/114020958-6f89e800-9870-11eb-8fca-201f01e00574.JPG)
 
