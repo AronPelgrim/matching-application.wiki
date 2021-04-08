@@ -3,12 +3,12 @@ Om in VS Code een kleurthema te krijgen moet je het volgende doen; ``` File > Pr
 ![Naamloos](https://user-images.githubusercontent.com/74137185/113997029-0dbd8400-9858-11eb-9162-c62f880cac7a.png)
 
 ## User and Workspace 
-User Settings: Instellingen die wereldwijd van toepassing zijn op elk exemplaar van VS Code dat u opent.
+User Settings: Instellingen die wereldwijd van toepassing zijn op elk exemplaar van VS Code dat je opent.
 Workspace Settings: Instellingen die zijn opgeslagen in jou Workspace en alleen van toepassing zijn wanneer de werkruimte is geopend.
 Om deze settings te maken moet je het volgende doen; ``` File > Preferences > Settings ```. Elke instelling kan worden bewerkt door een checkbox, een input of een drop-down list. Bewerk de tekst of selecteer de optie die je wilt wijzigen in de gewenste instellingen. Als standaard toont VS Code de Settings editor, maar u kunt nog steeds het onderliggende settings.json-bestand bewerken door de Open Settings (JSON) command te gebruiken of door je default settings editor te wijzigen met de instelling workbench.settings.editor. Voor windows is deze zo te bereiken ``` %APPDATA%\Code\User\settings.json ```.
 
 ## Market place
-Om mijn text editor (VSC) te optimaliseren heb ik gekeken naar een aantal goede extensies op de marketplace. Een aantal extensies die ik heb geinstalleerd zijn een live server om direct resultaat van de code te zien, Git Lens om informatie van je commits naar Git in de code te kunnen bekijken en een Material Icon Theme zodat de juiste icoontjes bij m'n files worden geplaatst voor overzicht.
+Om mijn text editor (VSC) te optimaliseren heb ik gekeken naar een aantal goede extensies op de marketplace. Een aantal extensies die ik heb geinstalleerd zijn een live server om direct resultaat van de code te zien, Git Lens om informatie van je commits naar Git in de code te kunnen bekijken en een Material Icon Theme zodat de juiste icoontjes bij m'n files worden geplaatst voor overzicht. Ook heb ik de EJS language support geinstalleerd waarmee je met shortcuts, EJS code snippets kan maken, erg handig als je nieuw bent met deze taal.
 
 ![Knipsel](https://user-images.githubusercontent.com/74137185/110656953-bb3d6900-81c0-11eb-8def-0bd622824ae8.JPG)
 
